@@ -1,0 +1,7 @@
+{
+  "name": "One Minute Silence",
+  "description": "A minimalist, intelligent meditation app that creates personalized one-minute silence sessions with mantras and energy-enhancing frequencies based on your current emotional state.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
